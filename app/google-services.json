@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107458923875",
+    "project_id": "filmq-88dcb",
+    "storage_bucket": "filmq-88dcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107458923875:android:c5441430a0cbb48b535756",
+        "android_client_info": {
+          "package_name": "com.example.filmq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPR0vxVpBZsRgV3iQ1TQIDmu0SbrKCYJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
